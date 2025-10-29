@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Orders - Farm Produce Marketplace</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: "Poppins", sans-serif;
+            background-color: #f4f4f4;
+        }
+
+        header {
+            background-color: #2e7d32;
+            color: white;
+            padding: 15px 0;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            margin: 0 15px;
+            text-decoration: none;
+            font-weight: 500;
+        }
+
+        nav a:hover {
+            color: #c8e6c9;
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: 40px auto;
+            background: white;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+        }
+
+        h2 {
+            text-align: center;
+            color: #2e7d32;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 25px;
+        }
+
+        th, td {
+            border: 1px solid #ddd;
+            padding: 12px;
+            text-align: center;
+        }
+
+        th {
+            background-color: #43a047;
+            color: white;
+        }
+
+        tr:hover {
+            background-color: #f1f8e9;
+        }
+
+        .btn {
+            background: #66bb6a;
+            color: white;
+            border: none;
+            padding: 10px 15px;
+            border-radius: 6px;
+            cursor: pointer;
+            margin-top: 20px;
+        }
+
+        .btn:hover {
+            background: #388e3c;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Orders Dashboard</h1>
+    <nav>
+        <a href="/">Home</a>
+        <a href="/products">Products</a>
+        <a href="/users">Farmers</a>
+        <a href="/orders">Orders</a>
+    </nav>
+</header>
+
+<div class="container">
+    <h2>Order Details</h2>
+    <table>
+        <tr>
+            <th>Order ID</th>
+            <th>Order Name</th>
+            <th>Buyer</th>
+            <th>Product</th>
+            <th>Quantity</th>
+            <th>Total Price (₹)</th>
+            <th>Status</th>
+        </tr>
+        <tr>
+            <td>1</td>
+            <td>Order1</td>
+            <td>Meena</td>
+            <td>Rice</td>
+            <td>5</td>
+            <td>275.0</td>
+            <td>Pending</td>
+        </tr>
+    </table>
+
+    <button class="btn">Add Order</button>
+</div>
+
+</body>
+</html>
